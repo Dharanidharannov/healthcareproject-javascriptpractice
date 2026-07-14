@@ -30,7 +30,7 @@ function CalculatorPage(){
       <h1 className="text-2xl font-bold mb-4">Calculator</h1>
 
       <input
-        type="text"
+        type="number"
         placeholder="Enter First Number"
         className="border p-2 w-full mb-3"
         value={num1}
@@ -38,7 +38,7 @@ function CalculatorPage(){
       />
 
       <input
-        type="text"
+        type="number"
         placeholder="Enter Second Number"
         className="border p-2 w-full mb-4"
         value={num2}
